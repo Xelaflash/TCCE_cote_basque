@@ -22,11 +22,11 @@
     "eslint-plugin-prettier": "^3.1.0",
     "eslint-plugin-react": "^7.13.0",
     "eslint-plugin-react-hooks": "^1.6.0",
-    "node-sass": "^4.12.0",
     "postcss-loader": "^3.0.0",
     "postcss-preset-env": "^6.7.0",
     "prettier": "^1.17.1",
     "purgecss-webpack-plugin": "^1.6.0",
+    "sass": "^1.32.13",
     "sass-loader": "^7.1.0",
     "style-loader": "^1.0.0",
     "uglifyjs-webpack-plugin": "^2.2.0",
@@ -35,7 +35,7 @@
   },
   "scripts": {
     "start": "NODE_ENV=development ./node_modules/webpack/bin/webpack.js --watch -d --color",
-    "build": "NODE_ENV=production ./node_modules/webpack/bin/webpack.js --bail -p"
+    "build": "NODE_ENV=production NODE_OPTIONS=--openssl-legacy-provider ./node_modules/webpack/bin/webpack.js --bail -p"
   },
   "dependencies": {
     "@babel/polyfill": "^7.7.0",
