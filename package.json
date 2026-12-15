@@ -40,5 +40,9 @@
   "dependencies": {
     "@babel/polyfill": "^7.7.0",
     "babel-eslint": "^10.0.1"
+  },
+  "resolutions": {
+    "cross-spawn": "^6.0.8",
+    "tar": "^8.0.2"
   }
 }
